@@ -6,7 +6,7 @@
 # referenced by `download` must exist first (see PUBLISHING.md here).
 
 id = "igz_smooth_edges"
-version = "1.0.2"
+version = "1.0.3"
 author = "Ezequiel M. Rezende"
 author_url = "https://github.com/em-rezende"
 
@@ -17,9 +17,9 @@ repository = "https://github.com/em-rezende/Ingetrazo-igz-smooth-edges"
 
 # Tagged GitHub Release asset — never a branch URL, so what a maintainer
 # reviewed is exactly what users download. One folder with an __init__.py.
-download = "https://github.com/em-rezende/Ingetrazo-igz-smooth-edges/releases/download/v1.0.2/igz_smooth_edges.zip"
+download = "https://github.com/em-rezende/Ingetrazo-igz-smooth-edges/releases/download/v1.0.3/igz_smooth_edges.zip"
 # certutil -hashfile dist\igz_smooth_edges.zip SHA256  (Windows)
-sha256 = "ec200a25319c7123ae20bbd6702e1e22539960fa528473338108787e569e05c0"
+sha256 = "10092bcef4a5c21446b67d6853e8227fce197f1d67268f16fd72bf88f665c074"
 
 # IngeTrazo version tested with (the 0.6.3 series).
 ingetrazo = "0.6.3"
